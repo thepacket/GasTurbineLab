@@ -21,17 +21,17 @@
     "vite-plugin-pwa": "^2.0.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@types/node": "^26.6.5",
-    "@types/react": "^19.2.18",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.2.7",
     "@types/three": "^0.186.0",
-    "@vitejs/plugin-react": "^6.1.1",
-    "oxlint": "^1.81.0",
-    "sharp": "^0.35.5",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.0",
-    "vitest": "^5.0.4"
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "sharp": "^0.35.6",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   },
   "license": "MIT"
 }
